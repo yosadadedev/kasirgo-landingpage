@@ -50,7 +50,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "KasirGo - Aplikasi Kasir Digital & POS untuk UMKM",
     description: "Aplikasi kasir digital dan POS untuk UMKM Indonesia, mudah & praktis dipakai.",
-  }
+  },
+  verification: {
+    other: {
+      "buildersharbour-verification": "bh-c53e642155a219e50e0116c42b0ae0ef",
+    },
+  },
 };
 
 const jsonLd = {
